@@ -52,7 +52,7 @@ Annexes
    software version
 
 
-`Object-Service concept <https://github.com/fbridault/sandbox/wiki/SDM-SAD-ObjService>`_
+`Object-Service concept <https://github.com/fbridault/sandbox/wiki/Object-Service>`_
 ======================
 
 `Signal-slot communication <https://github.com/fbridault/sandbox/wiki/SDM-SAD-SigSlot>`_
