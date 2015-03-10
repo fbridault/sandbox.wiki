@@ -14,4 +14,6 @@ Terminology :
 
 Generalities :
 ******************
-Lien vers une nouvelle page.
+`Lien vers une nouvelle page`.
+
+.. _Lien vers une nouvelle page: https://github.com/fbridault/sandbox/wiki/doc1
