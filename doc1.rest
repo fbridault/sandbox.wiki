@@ -1,10 +1,59 @@
-Titre 1 :
-*****************
-Titre 1.1 :
-=================
-- Rules are mandatory. Any rule can be (exceptionally) exceeded, but if so, it has to be rigorously justified.
-- Recommendations are optional.
 
-Titre 2 :
-******************
-.. rule :: Preferred language
+=======================================
+Software Architecture Description (SAD)
+=======================================
+
+
+.. section-numbering::
+
+.. contents::
+    :depth: 1
+
+General
+========
+
+Introduction
+------------
+
+All our software are developted with the open source framework :
+FrameWork for Software Production Line as known as FW4SPL or F4S. This
+framework, created by Ircad, is a modular workspace for rapid
+application development. It provides some software modules to make
+easier the creation of software application. It is mainly dedicated to
+the medical software. Therefore, many functionalities like digital image
+processing, simulation of medical interactions are allowed.
+
+FW4SPL is a component-oriented architecture with the notion of
+role-based programming. This architecture consists of a set of
+cross-platform C++ libraries and it is multi-plateforms (runs under
+Windows, Linux and MacOS). It has been built around three ideas:
+
+-  The concept of data and services
+-  The component approach
+-  The communication links
+
+This document will introduce the general architecture of FW4SPL.
+
+Annexes
+-------
+
+-  Bundle and Srclib description: this document describes briefly all
+   projects (libraries and components) used in the architecture.
+-  Objects list: this document describes briefly all data used in the
+   architecture.
+-  Services list: this document describes briefly all services used in
+   the architecture.
+-  SOUP: this document contains a description of libraries used to
+   support this architecture and its functionalities.
+-  OSR diagram: this document introduces how an application
+   configuration is represented on a diagram.
+-  Medical data version: this document represents the life cycle of the
+   Visible Patient medical data and its modifications between different
+   software version
+
+
+Object-Service concept
+======================
+
+Signal-slot communication
+=========================
