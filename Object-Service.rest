@@ -1,4 +1,9 @@
 
+.. section-numbering::
+
+.. contents::
+    :depth: 1
+
 Introduction
 ------------
 
